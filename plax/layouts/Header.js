@@ -53,22 +53,6 @@ const Header = ({ dark }) => {
             <li className={`${activeMenuFuntion(["services"])}`}>
               <Link href="services">Services</Link>
             </li>
-            <li
-              className={`mil-has-children ${activeMenuFuntion([
-                "blog",
-                "publication",
-              ])}`}
-            >
-              <a href="#.">Blog</a>
-              <ul>
-                <li>
-                  <Link href="blog">Blog list</Link>
-                </li>
-                <li>
-                  <Link href="publication">Blog details</Link>
-                </li>
-              </ul>
-            </li>
             <li className={`${activeMenuFuntion(["contact"])}`}>
               <Link href="contact">Contact</Link>
             </li>
