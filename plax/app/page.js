@@ -1,6 +1,5 @@
 "use client";
 import Banner from "@/components/Banner";
-import { CallToAction1 } from "@/components/CallToAction";
 import { Testimonials2 } from "@/components/Testimonials";
 import PlaxLayout from "@/layouts/PlaxLayout";
 import Link from "next/link";
@@ -332,8 +331,6 @@ const page = () => {
         </div>
       </div>
       {/* testimonials end */}
-      {/* call to action */}
-      <CallToAction1 />
     </PlaxLayout>
   );
 };

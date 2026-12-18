@@ -1,5 +1,4 @@
 import { PageBanner } from "@/components/Banner";
-import { CallToAction2 } from "@/components/CallToAction";
 import PlaxLayout from "@/layouts/PlaxLayout";
 const page = () => {
   return (
@@ -96,9 +95,6 @@ const page = () => {
         </div>
       </div>
       {/* contact end */}
-      {/* call to action */}
-      <CallToAction2 />
-      {/* call to action end */}
     </PlaxLayout>
   );
 };
